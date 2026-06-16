@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Booking App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎬 Movie Booking App</h1>
+    </header>
+
+    <div class="container">
+
+        <div class="movie-card">
+            <img src="https://via.placeholder.com/250x350" alt="Movie">
+            <h2>Avengers Endgame</h2>
+            <p>Price: ₹250</p>
+
+            <label>Select Tickets:</label>
+            <input type="number" id="tickets" min="1" value="1">
+
+            <button onclick="bookTicket()">Book Now</button>
+        </div>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
